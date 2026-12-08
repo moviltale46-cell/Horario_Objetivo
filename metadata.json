@@ -1,0 +1,6 @@
+{
+  "name": "TurnoMeta — Gestión Comercial y Horarios",
+  "description": "Plataforma de gestión de horarios mensuales, descansos automáticos, compensación de feriados y objetivos proporcionales de ventas respaldada en GitHub JSON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

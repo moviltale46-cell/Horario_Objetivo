@@ -1,0 +1,135 @@
+[
+  {
+    "id": "u-admin",
+    "username": "admin",
+    "name": "Administrador General",
+    "shortName": "Admin",
+    "role": "admin",
+    "teamId": null,
+    "active": true,
+    "createdAt": "2026-11-25T09:00:00.000Z",
+    "updatedAt": "2026-11-25T09:00:00.000Z"
+  },
+  {
+    "id": "u-asesor-consulta",
+    "username": "asesor",
+    "name": "Asesor de Ventas (Consulta)",
+    "shortName": "Asesor",
+    "role": "asesor_ventas",
+    "teamId": null,
+    "active": true,
+    "isSharedAccess": true,
+    "createdAt": "2026-12-07T12:38:00.000Z",
+    "updatedAt": "2026-12-07T12:38:00.000Z"
+  },
+  {
+    "id": "u-pancho",
+    "username": "pancho",
+    "name": "Francisco 'Pancho' Mendoza",
+    "shortName": "Pancho",
+    "role": "jefe_ventas",
+    "teamId": "team-pancho",
+    "active": true,
+    "createdAt": "2026-11-25T09:00:00.000Z",
+    "updatedAt": "2026-11-25T09:00:00.000Z"
+  },
+  {
+    "id": "u-supervisor",
+    "username": "lucia",
+    "name": "Lucía Paredes",
+    "shortName": "Lucía P.",
+    "role": "supervisor_ventas",
+    "teamId": "team-pancho",
+    "active": true,
+    "createdAt": "2026-11-25T09:00:00.000Z",
+    "updatedAt": "2026-11-25T09:00:00.000Z"
+  },
+  {
+    "id": "u-gustavo",
+    "username": "",
+    "name": "Gustavo Rojas",
+    "shortName": "Gustavo",
+    "role": "asesor_ventas",
+    "teamId": "team-pancho",
+    "active": true,
+    "createdAt": "2026-11-25T09:00:00.000Z",
+    "updatedAt": "2026-11-25T09:00:00.000Z"
+  },
+  {
+    "id": "u-jeferson",
+    "username": "",
+    "name": "Jeferson Quispe",
+    "shortName": "Jeferson",
+    "role": "asesor_ventas",
+    "teamId": "team-pancho",
+    "active": true,
+    "createdAt": "2026-11-25T09:00:00.000Z",
+    "updatedAt": "2026-11-25T09:00:00.000Z"
+  },
+  {
+    "id": "u-aixa",
+    "username": "",
+    "name": "Aixa Navarro",
+    "shortName": "Aixa",
+    "role": "asesor_ventas",
+    "teamId": "team-pancho",
+    "active": true,
+    "createdAt": "2026-11-25T09:00:00.000Z",
+    "updatedAt": "2026-11-25T09:00:00.000Z"
+  },
+  {
+    "id": "u-melanie",
+    "username": "",
+    "name": "Melanie Torres",
+    "shortName": "Melanie",
+    "role": "asesor_ventas",
+    "teamId": "team-pancho",
+    "active": true,
+    "createdAt": "2026-11-25T09:00:00.000Z",
+    "updatedAt": "2026-11-25T09:00:00.000Z"
+  },
+  {
+    "id": "u-jesus",
+    "username": "",
+    "name": "Jesús Ramírez",
+    "shortName": "Jesus",
+    "role": "asesor_ventas",
+    "teamId": "team-pancho",
+    "active": true,
+    "createdAt": "2026-11-25T09:00:00.000Z",
+    "updatedAt": "2026-11-25T09:00:00.000Z"
+  },
+  {
+    "id": "u-dervis",
+    "username": "",
+    "name": "Dervis Vargas",
+    "shortName": "Dervis",
+    "role": "asesor_ventas",
+    "teamId": "team-pancho",
+    "active": true,
+    "createdAt": "2026-11-25T09:00:00.000Z",
+    "updatedAt": "2026-11-25T09:00:00.000Z"
+  },
+  {
+    "id": "u-carlos",
+    "username": "",
+    "name": "Carlos Castro",
+    "shortName": "Carlos C.",
+    "role": "asesor_ventas",
+    "teamId": "team-pancho",
+    "active": true,
+    "createdAt": "2026-11-25T09:00:00.000Z",
+    "updatedAt": "2026-11-25T09:00:00.000Z"
+  },
+  {
+    "id": "u-brenda",
+    "username": "",
+    "name": "Brenda Salas",
+    "shortName": "Brenda",
+    "role": "asesor_ventas",
+    "teamId": "team-pancho",
+    "active": true,
+    "createdAt": "2026-11-25T09:00:00.000Z",
+    "updatedAt": "2026-11-25T09:00:00.000Z"
+  }
+]

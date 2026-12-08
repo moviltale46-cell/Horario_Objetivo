@@ -1,0 +1,10 @@
+[
+  {
+    "id": "team-pancho",
+    "name": "TEAM PANCHO",
+    "managerUserId": "u-pancho",
+    "supervisorUserId": "u-supervisor",
+    "active": true,
+    "createdAt": "2026-11-25T09:00:00.000Z"
+  }
+]

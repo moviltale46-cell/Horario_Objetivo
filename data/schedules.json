@@ -1,0 +1,132 @@
+{
+  "months": {
+    "2026-12": {
+      "shifts": [
+        { "id": "s-1201-lb", "date": "2026-12-01", "teamId": "team-pancho", "projectId": "proj-bosques", "advisorIds": ["u-gustavo"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1201-lp", "date": "2026-12-01", "teamId": "team-pancho", "projectId": "proj-praderas", "advisorIds": ["u-melanie"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1201-liv", "date": "2026-12-01", "teamId": "team-pancho", "projectId": "proj-liv360", "advisorIds": ["u-jeferson"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1201-l41", "date": "2026-12-01", "teamId": "team-pancho", "projectId": "proj-lima41", "advisorIds": ["u-dervis"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1201-mon", "date": "2026-12-01", "teamId": "team-pancho", "projectId": "proj-monet", "advisorIds": ["u-brenda"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+
+        { "id": "s-1202-lb", "date": "2026-12-02", "teamId": "team-pancho", "projectId": "proj-bosques", "advisorIds": ["u-gustavo"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1202-lp", "date": "2026-12-02", "teamId": "team-pancho", "projectId": "proj-praderas", "advisorIds": ["u-melanie"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1202-liv", "date": "2026-12-02", "teamId": "team-pancho", "projectId": "proj-liv360", "advisorIds": ["u-aixa"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1202-l41", "date": "2026-12-02", "teamId": "team-pancho", "projectId": "proj-lima41", "advisorIds": ["u-carlos"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1202-mon", "date": "2026-12-02", "teamId": "team-pancho", "projectId": "proj-monet", "advisorIds": ["u-jesus"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+
+        { "id": "s-1203-lb", "date": "2026-12-03", "teamId": "team-pancho", "projectId": "proj-bosques", "advisorIds": ["u-gustavo"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1203-lp", "date": "2026-12-03", "teamId": "team-pancho", "projectId": "proj-praderas", "advisorIds": ["u-aixa"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1203-liv", "date": "2026-12-03", "teamId": "team-pancho", "projectId": "proj-liv360", "advisorIds": ["u-jesus"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1203-l41", "date": "2026-12-03", "teamId": "team-pancho", "projectId": "proj-lima41", "advisorIds": ["u-dervis"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1203-mon", "date": "2026-12-03", "teamId": "team-pancho", "projectId": "proj-monet", "advisorIds": ["u-brenda"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+
+        { "id": "s-1204-lb", "date": "2026-12-04", "teamId": "team-pancho", "projectId": "proj-bosques", "advisorIds": ["u-aixa"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1204-lp", "date": "2026-12-04", "teamId": "team-pancho", "projectId": "proj-praderas", "advisorIds": ["u-melanie"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1204-liv", "date": "2026-12-04", "teamId": "team-pancho", "projectId": "proj-liv360", "advisorIds": ["u-jeferson"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1204-l41", "date": "2026-12-04", "teamId": "team-pancho", "projectId": "proj-lima41", "advisorIds": ["u-carlos"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1204-mon", "date": "2026-12-04", "teamId": "team-pancho", "projectId": "proj-monet", "advisorIds": ["u-jesus"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+
+        { "id": "s-1205-lb", "date": "2026-12-05", "teamId": "team-pancho", "projectId": "proj-bosques", "advisorIds": ["u-gustavo", "u-jeferson"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1205-lp", "date": "2026-12-05", "teamId": "team-pancho", "projectId": "proj-praderas", "advisorIds": ["u-melanie"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1205-liv", "date": "2026-12-05", "teamId": "team-pancho", "projectId": "proj-liv360", "advisorIds": ["u-jesus"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1205-l41", "date": "2026-12-05", "teamId": "team-pancho", "projectId": "proj-lima41", "advisorIds": ["u-dervis"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1205-mon", "date": "2026-12-05", "teamId": "team-pancho", "projectId": "proj-monet", "advisorIds": ["u-brenda", "u-carlos"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+
+        { "id": "s-1206-lb", "date": "2026-12-06", "teamId": "team-pancho", "projectId": "proj-bosques", "advisorIds": ["u-gustavo"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1206-lp", "date": "2026-12-06", "teamId": "team-pancho", "projectId": "proj-praderas", "advisorIds": ["u-melanie"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1206-liv", "date": "2026-12-06", "teamId": "team-pancho", "projectId": "proj-liv360", "advisorIds": ["u-jeferson"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1206-l41", "date": "2026-12-06", "teamId": "team-pancho", "projectId": "proj-lima41", "advisorIds": ["u-dervis", "u-carlos"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1206-mon", "date": "2026-12-06", "teamId": "team-pancho", "projectId": "proj-monet", "advisorIds": ["u-brenda", "u-aixa"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+
+        { "id": "s-1207-lb", "date": "2026-12-07", "teamId": "team-pancho", "projectId": "proj-bosques", "advisorIds": ["u-carlos"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1207-lp", "date": "2026-12-07", "teamId": "team-pancho", "projectId": "proj-praderas", "advisorIds": ["u-melanie"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1207-liv", "date": "2026-12-07", "teamId": "team-pancho", "projectId": "proj-liv360", "advisorIds": ["u-aixa"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1207-l41", "date": "2026-12-07", "teamId": "team-pancho", "projectId": "proj-lima41", "advisorIds": ["u-dervis"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1207-mon", "date": "2026-12-07", "teamId": "team-pancho", "projectId": "proj-monet", "advisorIds": ["u-jesus"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+
+        { "id": "s-1208-lb", "date": "2026-12-08", "teamId": "team-pancho", "projectId": "proj-bosques", "advisorIds": ["u-gustavo"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1208-lp", "date": "2026-12-08", "teamId": "team-pancho", "projectId": "proj-praderas", "advisorIds": ["u-jeferson"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1208-liv", "date": "2026-12-08", "teamId": "team-pancho", "projectId": "proj-liv360", "advisorIds": ["u-aixa"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1208-l41", "date": "2026-12-08", "teamId": "team-pancho", "projectId": "proj-lima41", "advisorIds": ["u-dervis"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1208-mon", "date": "2026-12-08", "teamId": "team-pancho", "projectId": "proj-monet", "advisorIds": ["u-brenda"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+
+        { "id": "s-1209-lb", "date": "2026-12-09", "teamId": "team-pancho", "projectId": "proj-bosques", "advisorIds": ["u-gustavo", "u-aixa"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1209-lp", "date": "2026-12-09", "teamId": "team-pancho", "projectId": "proj-praderas", "advisorIds": ["u-melanie"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1209-liv", "date": "2026-12-09", "teamId": "team-pancho", "projectId": "proj-liv360", "advisorIds": ["u-jesus"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1209-l41", "date": "2026-12-09", "teamId": "team-pancho", "projectId": "proj-lima41", "advisorIds": ["u-carlos"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1209-mon", "date": "2026-12-09", "teamId": "team-pancho", "projectId": "proj-monet", "advisorIds": ["u-brenda"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+
+        { "id": "s-1210-lb", "date": "2026-12-10", "teamId": "team-pancho", "projectId": "proj-bosques", "advisorIds": ["u-jeferson"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1210-lp", "date": "2026-12-10", "teamId": "team-pancho", "projectId": "proj-praderas", "advisorIds": ["u-melanie"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1210-liv", "date": "2026-12-10", "teamId": "team-pancho", "projectId": "proj-liv360", "advisorIds": ["u-carlos"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1210-l41", "date": "2026-12-10", "teamId": "team-pancho", "projectId": "proj-lima41", "advisorIds": ["u-dervis"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1210-mon", "date": "2026-12-10", "teamId": "team-pancho", "projectId": "proj-monet", "advisorIds": ["u-jesus"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+
+        { "id": "s-1211-lb", "date": "2026-12-11", "teamId": "team-pancho", "projectId": "proj-bosques", "advisorIds": ["u-gustavo", "u-jeferson"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1211-lp", "date": "2026-12-11", "teamId": "team-pancho", "projectId": "proj-praderas", "advisorIds": ["u-melanie"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1211-liv", "date": "2026-12-11", "teamId": "team-pancho", "projectId": "proj-liv360", "advisorIds": ["u-jesus"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1211-l41", "date": "2026-12-11", "teamId": "team-pancho", "projectId": "proj-lima41", "advisorIds": ["u-dervis", "u-carlos"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1211-mon", "date": "2026-12-11", "teamId": "team-pancho", "projectId": "proj-monet", "advisorIds": ["u-brenda"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+
+        { "id": "s-1212-lb", "date": "2026-12-12", "teamId": "team-pancho", "projectId": "proj-bosques", "advisorIds": ["u-gustavo", "u-jeferson"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1212-lp", "date": "2026-12-12", "teamId": "team-pancho", "projectId": "proj-praderas", "advisorIds": ["u-aixa"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1212-liv", "date": "2026-12-12", "teamId": "team-pancho", "projectId": "proj-liv360", "advisorIds": ["u-jesus"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1212-l41", "date": "2026-12-12", "teamId": "team-pancho", "projectId": "proj-lima41", "advisorIds": ["u-dervis"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1212-mon", "date": "2026-12-12", "teamId": "team-pancho", "projectId": "proj-monet", "advisorIds": ["u-brenda"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+
+        { "id": "s-1213-lb", "date": "2026-12-13", "teamId": "team-pancho", "projectId": "proj-bosques", "advisorIds": ["u-gustavo"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1213-lp", "date": "2026-12-13", "teamId": "team-pancho", "projectId": "proj-praderas", "advisorIds": ["u-melanie"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1213-liv", "date": "2026-12-13", "teamId": "team-pancho", "projectId": "proj-liv360", "advisorIds": ["u-aixa"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1213-l41", "date": "2026-12-13", "teamId": "team-pancho", "projectId": "proj-lima41", "advisorIds": ["u-carlos"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1213-mon", "date": "2026-12-13", "teamId": "team-pancho", "projectId": "proj-monet", "advisorIds": ["u-brenda"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+
+        { "id": "s-1214-lb", "date": "2026-12-14", "teamId": "team-pancho", "projectId": "proj-bosques", "advisorIds": ["u-gustavo"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1214-lp", "date": "2026-12-14", "teamId": "team-pancho", "projectId": "proj-praderas", "advisorIds": ["u-melanie"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1214-liv", "date": "2026-12-14", "teamId": "team-pancho", "projectId": "proj-liv360", "advisorIds": ["u-aixa"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1214-l41", "date": "2026-12-14", "teamId": "team-pancho", "projectId": "proj-lima41", "advisorIds": ["u-dervis"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1214-mon", "date": "2026-12-14", "teamId": "team-pancho", "projectId": "proj-monet", "advisorIds": ["u-jesus"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+
+        { "id": "s-1215-lb", "date": "2026-12-15", "teamId": "team-pancho", "projectId": "proj-bosques", "advisorIds": ["u-gustavo"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1215-lp", "date": "2026-12-15", "teamId": "team-pancho", "projectId": "proj-praderas", "advisorIds": ["u-melanie"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1215-liv", "date": "2026-12-15", "teamId": "team-pancho", "projectId": "proj-liv360", "advisorIds": ["u-jeferson"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1215-l41", "date": "2026-12-15", "teamId": "team-pancho", "projectId": "proj-lima41", "advisorIds": ["u-dervis"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1215-mon", "date": "2026-12-15", "teamId": "team-pancho", "projectId": "proj-monet", "advisorIds": ["u-brenda"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+
+        { "id": "s-1216-lb", "date": "2026-12-16", "teamId": "team-pancho", "projectId": "proj-bosques", "advisorIds": ["u-gustavo"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1216-lp", "date": "2026-12-16", "teamId": "team-pancho", "projectId": "proj-praderas", "advisorIds": ["u-aixa"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1216-liv", "date": "2026-12-16", "teamId": "team-pancho", "projectId": "proj-liv360", "advisorIds": ["u-jesus"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1216-l41", "date": "2026-12-16", "teamId": "team-pancho", "projectId": "proj-lima41", "advisorIds": ["u-carlos"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1216-mon", "date": "2026-12-16", "teamId": "team-pancho", "projectId": "proj-monet", "advisorIds": ["u-brenda"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+
+        { "id": "s-1217-lb", "date": "2026-12-17", "teamId": "team-pancho", "projectId": "proj-bosques", "advisorIds": ["u-jeferson"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1217-lp", "date": "2026-12-17", "teamId": "team-pancho", "projectId": "proj-praderas", "advisorIds": ["u-melanie"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1217-liv", "date": "2026-12-17", "teamId": "team-pancho", "projectId": "proj-liv360", "advisorIds": ["u-aixa"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1217-l41", "date": "2026-12-17", "teamId": "team-pancho", "projectId": "proj-lima41", "advisorIds": ["u-dervis"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1217-mon", "date": "2026-12-17", "teamId": "team-pancho", "projectId": "proj-monet", "advisorIds": ["u-jesus"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+
+        { "id": "s-1218-lp", "date": "2026-12-18", "teamId": "team-pancho", "projectId": "proj-praderas", "advisorIds": ["u-melanie"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1218-liv", "date": "2026-12-18", "teamId": "team-pancho", "projectId": "proj-liv360", "advisorIds": ["u-jeferson"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1218-l41", "date": "2026-12-18", "teamId": "team-pancho", "projectId": "proj-lima41", "advisorIds": ["u-dervis"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1218-mon", "date": "2026-12-18", "teamId": "team-pancho", "projectId": "proj-monet", "advisorIds": ["u-brenda"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+
+        { "id": "s-1219-lb", "date": "2026-12-19", "teamId": "team-pancho", "projectId": "proj-bosques", "advisorIds": ["u-gustavo"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1219-lp", "date": "2026-12-19", "teamId": "team-pancho", "projectId": "proj-praderas", "advisorIds": ["u-aixa"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1219-liv", "date": "2026-12-19", "teamId": "team-pancho", "projectId": "proj-liv360", "advisorIds": ["u-jesus"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1219-l41", "date": "2026-12-19", "teamId": "team-pancho", "projectId": "proj-lima41", "advisorIds": ["u-jeferson", "u-carlos"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1219-mon", "date": "2026-12-19", "teamId": "team-pancho", "projectId": "proj-monet", "advisorIds": ["u-brenda"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+
+        { "id": "s-1220-lb", "date": "2026-12-20", "teamId": "team-pancho", "projectId": "proj-bosques", "advisorIds": ["u-jeferson"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1220-lp", "date": "2026-12-20", "teamId": "team-pancho", "projectId": "proj-praderas", "advisorIds": ["u-melanie"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1220-liv", "date": "2026-12-20", "teamId": "team-pancho", "projectId": "proj-liv360", "advisorIds": ["u-jesus"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1220-l41", "date": "2026-12-20", "teamId": "team-pancho", "projectId": "proj-lima41", "advisorIds": ["u-carlos"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+        { "id": "s-1220-mon", "date": "2026-12-20", "teamId": "team-pancho", "projectId": "proj-monet", "advisorIds": ["u-brenda"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" },
+
+        { "id": "s-1222-lb", "date": "2026-12-22", "teamId": "team-pancho", "projectId": "proj-bosques", "advisorIds": ["u-gustavo"], "updatedAt": "2026-12-01T08:00:00.000Z", "updatedBy": "u-pancho" }
+      ],
+      "restOverrides": [
+        { "id": "ro-1215-aixa", "date": "2026-12-15", "teamId": "team-pancho", "advisorId": "u-aixa", "type": "compensatorio", "holidayRefDate": "2026-12-08", "updatedAt": "2026-12-01T08:00:00.000Z" },
+        { "id": "ro-1218-carlos", "date": "2026-12-18", "teamId": "team-pancho", "advisorId": "u-carlos", "type": "compensatorio", "holidayRefDate": "2026-12-09", "updatedAt": "2026-12-01T08:00:00.000Z" }
+      ]
+    }
+  }
+}

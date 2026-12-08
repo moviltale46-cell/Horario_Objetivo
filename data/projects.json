@@ -1,0 +1,42 @@
+[
+  {
+    "id": "proj-bosques",
+    "name": "Los Bosques",
+    "teamId": "team-pancho",
+    "code": "LBQ",
+    "active": true,
+    "createdAt": "2026-11-25T09:00:00.000Z"
+  },
+  {
+    "id": "proj-praderas",
+    "name": "Las Praderas",
+    "teamId": "team-pancho",
+    "code": "LPR",
+    "active": true,
+    "createdAt": "2026-11-25T09:00:00.000Z"
+  },
+  {
+    "id": "proj-liv360",
+    "name": "LIV 360",
+    "teamId": "team-pancho",
+    "code": "LIV",
+    "active": true,
+    "createdAt": "2026-11-25T09:00:00.000Z"
+  },
+  {
+    "id": "proj-lima41",
+    "name": "Lima 41",
+    "teamId": "team-pancho",
+    "code": "L41",
+    "active": true,
+    "createdAt": "2026-11-25T09:00:00.000Z"
+  },
+  {
+    "id": "proj-monet",
+    "name": "Monet",
+    "teamId": "team-pancho",
+    "code": "MON",
+    "active": true,
+    "createdAt": "2026-11-25T09:00:00.000Z"
+  }
+]

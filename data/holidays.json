@@ -1,0 +1,23 @@
+[
+  {
+    "id": "hol-2026-12-08",
+    "date": "2026-12-08",
+    "name": "Inmaculada Concepción",
+    "active": true,
+    "scopeTeamIds": []
+  },
+  {
+    "id": "hol-2026-12-09",
+    "date": "2026-12-09",
+    "name": "Batalla de Ayacucho",
+    "active": true,
+    "scopeTeamIds": []
+  },
+  {
+    "id": "hol-2026-12-25",
+    "date": "2026-12-25",
+    "name": "Navidad",
+    "active": true,
+    "scopeTeamIds": []
+  }
+]

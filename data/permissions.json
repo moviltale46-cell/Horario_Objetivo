@@ -1,0 +1,82 @@
+{
+  "admin": {
+    "modules": {
+      "schedule": true,
+      "goals": true,
+      "rest_compliance": true,
+      "team_admin": true,
+      "holidays_admin": true,
+      "permissions_admin": true,
+      "platform_settings": true,
+      "github_deploy": true
+    },
+    "capabilities": {
+      "canEditSchedule": true,
+      "canEditGoals": true,
+      "canEditActualSales": true,
+      "canManageCatalogs": true,
+      "canManagePermissions": true,
+      "allTeamsScope": true
+    }
+  },
+  "jefe_ventas": {
+    "modules": {
+      "schedule": true,
+      "goals": true,
+      "rest_compliance": true,
+      "team_admin": false,
+      "holidays_admin": false,
+      "permissions_admin": false,
+      "platform_settings": false,
+      "github_deploy": false
+    },
+    "capabilities": {
+      "canEditSchedule": true,
+      "canEditGoals": true,
+      "canEditActualSales": true,
+      "canManageCatalogs": false,
+      "canManagePermissions": false,
+      "allTeamsScope": false
+    }
+  },
+  "supervisor_ventas": {
+    "modules": {
+      "schedule": true,
+      "goals": true,
+      "rest_compliance": true,
+      "team_admin": false,
+      "holidays_admin": false,
+      "permissions_admin": false,
+      "platform_settings": false,
+      "github_deploy": false
+    },
+    "capabilities": {
+      "canEditSchedule": false,
+      "canEditGoals": false,
+      "canEditActualSales": false,
+      "canManageCatalogs": false,
+      "canManagePermissions": false,
+      "allTeamsScope": false
+    }
+  },
+  "asesor_ventas": {
+    "modules": {
+      "schedule": true,
+      "goals": true,
+      "rest_compliance": false,
+      "team_admin": false,
+      "holidays_admin": false,
+      "permissions_admin": false,
+      "platform_settings": false,
+      "github_deploy": false
+    },
+    "capabilities": {
+      "canEditSchedule": false,
+      "canEditGoals": false,
+      "canEditActualSales": false,
+      "canManageCatalogs": false,
+      "canManagePermissions": false,
+      "allTeamsScope": true
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "entries": [
+    {
+      "month": "2026-12",
+      "teamId": "team-pancho",
+      "projectGoals": [
+        { "projectId": "proj-bosques", "targetSales": 10, "actualSales": 0 },
+        { "projectId": "proj-praderas", "targetSales": 8, "actualSales": 0 },
+        { "projectId": "proj-liv360", "targetSales": 5, "actualSales": 0 },
+        { "projectId": "proj-lima41", "targetSales": 8, "actualSales": 0 },
+        { "projectId": "proj-monet", "targetSales": 7, "actualSales": 0 }
+      ],
+      "advisorActuals": [],
+      "updatedAt": "2026-12-01T08:00:00.000Z",
+      "updatedBy": "u-pancho"
+    }
+  ]
+}
